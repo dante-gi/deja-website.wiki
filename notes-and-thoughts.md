@@ -9,4 +9,4 @@
 
 4. create a lost password retrieval
 
-5. . . . 
+5 more notes coming once i can get access to the site
